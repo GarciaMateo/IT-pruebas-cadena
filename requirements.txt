@@ -1,0 +1,10 @@
+librosa
+torchvggish
+torch
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+scipy
+openpyxl
